@@ -13,6 +13,8 @@ check all running services:
 find full name from username on ubuntu
 `grep "^your_username:" /etc/passwd | cut -d: -f5`
 
+__okay dude, first take notes on the README.__
+
 - [ ] Forensics
 - [ ] User Auditing
 - [ ] Insecure Files
